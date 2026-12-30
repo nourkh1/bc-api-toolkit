@@ -1,0 +1,59 @@
+{
+  "name": "bc-api-toolkit",
+  "version": "0.1.0",
+  "description": "Dependency-free TypeScript toolkit for the Microsoft Dynamics 365 Business Central API: authentication, paging, retries, error handling and safe OData queries.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "npm run typecheck && npm test && npm run build",
+    "prepublishOnly": "npm run check"
+  },
+  "keywords": [
+    "business-central",
+    "dynamics-365",
+    "dynamics-365-business-central",
+    "microsoft",
+    "erp",
+    "odata",
+    "api-client",
+    "oauth2",
+    "pagination",
+    "retry"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nourkh1/bc-api-toolkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nourkh1/bc-api-toolkit/issues"
+  },
+  "homepage": "https://github.com/nourkh1/bc-api-toolkit#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
